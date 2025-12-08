@@ -21,7 +21,7 @@ gem "jbuilder"
 # gem "bcrypt", "~> 3.1.7"
 
 # CUSTOM GEMS
-gem "friendly_id", "~> 5.5", ">= 5.5.1"
+gem "friendly_id", "~> 5.6"
 gem "faker"
 gem "stripe"
 
